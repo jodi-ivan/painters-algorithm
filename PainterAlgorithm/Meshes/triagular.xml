@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<mesh>
+  <tranformation>
+    <position x="0" y="0" z="0" />
+    <rotation x="0" y="0" z="0" />
+  </tranformation>
+  <points>
+    <!-- index 0 -->
+    <point x="0" y="0" z="0"/>
+
+    <!-- index 1 -->
+    <point x="0" y="0" z="-2"/>
+
+    <!-- index 2 -->
+    <point x="2" y="0" z="-2"/>
+
+    <!-- index 3 -->
+    <point x="2" y="0" z="0"/>
+
+    <!-- index 4 -->
+    <point x="1" y="2" z="-1"/>
+  </points>
+  <surfaces>
+
+    <surface color="#0000FF">
+      <vertices>
+        <!--the index 0 of the points-->
+        <vertex>0</vertex>
+
+        <!--the index 1 of the points-->
+        <vertex>1</vertex>
+
+        <!--the index 4 of the points-->
+        <vertex>4</vertex>
+      </vertices>
+    </surface>
+
+    <surface color="#FFFF00">
+      <vertices>
+        <vertex>0</vertex>
+        <vertex>3</vertex>
+        <vertex>4</vertex>
+      </vertices>
+    </surface>
+
+    <surface color="#FF0000">
+      <vertices>
+        <vertex>1</vertex>
+        <vertex>4</vertex>
+        <vertex>2</vertex>
+      </vertices>
+    </surface>
+
+    <surface color="#00FF00">
+      <vertices>
+        <vertex>2</vertex>
+        <vertex>3</vertex>
+        <vertex>4</vertex>
+      </vertices>
+    </surface>
+
+    <surface color="#00FFFF">
+      <vertices>
+        <vertex>0</vertex>
+        <vertex>1</vertex>
+        <vertex>3</vertex>
+      </vertices>
+    </surface>
+
+    <surface color="#00FFFF">
+      <vertices>
+        <vertex>1</vertex>
+        <vertex>2</vertex>
+        <vertex>3</vertex>
+      </vertices>
+    </surface>
+
+  </surfaces>
+
+</mesh>
